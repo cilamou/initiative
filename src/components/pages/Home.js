@@ -17,7 +17,7 @@ function Home() {
                     alt="Logo"
                     className="home-logo"
                 />
-                <h1 className="home-title">Initiative</h1>
+                <h1 className="home-title">Reopening Channels for Communication Foundation</h1>
             </section>
 
             {/* sect 2 */}
