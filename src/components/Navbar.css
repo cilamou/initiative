@@ -99,6 +99,14 @@
     left: -100%;
     opacity: 1;
     transition: all 0.5s ease;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .navbar-container {
+    max-width: 100%;
+    padding: 0 1rem;
+    justify-content: space-between;
   }
 
   .nav-menu.active {

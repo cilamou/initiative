@@ -59,22 +59,22 @@ function Navbar() {
                     )}
                 </div>
                 <ul className={click ? 'nav-menu active' : 'nav-menu'}>
-                    <li className='nave-item'>
+                    <li className='nav-item'>
                         <Link to='/' className='nav-links' onClick={closeMobileMenu}>
                             Home
                         </Link>
                     </li>
-                    <li className='nave-item'>
+                    <li className='nav-item'>
                         <Link to='/take-action' className='nav-links' onClick={closeMobileMenu}>
                             Take Action
                         </Link>
                     </li>
-                    <li className='nave-item'>
+                    <li className='nav-item'>
                         <Link to='/discussions' className='nav-links' onClick={closeMobileMenu}>
                             Discussions
                         </Link>
                     </li>
-                    <li className='nave-item'>
+                    <li className='nav-item'>
                         <Link to='/events' className='nav-links' onClick={closeMobileMenu}>
                             Events
                         </Link>
