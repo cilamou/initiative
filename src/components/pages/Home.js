@@ -17,14 +17,14 @@ function Home() {
                     alt="Logo"
                     className="home-logo"
                 />
-                <h1 className="home-title">Reopening Channels for Communication Foundation</h1>
+                <h1 className="home-title">RCCF</h1>
             </section>
 
             {/* sect 2 */}
             <section className="home-section home-right">
-                <h2 className="home-heading">Heading</h2>
+                <h2 className="home-heading">Reopening Channels for Communication Foundation</h2>
                 <p className="home-desc">
-                    Description
+                    What we do.
                 </p>
                 <Button buttonStyle="btn--outline" buttonSize="btn--large">
                     JOIN US

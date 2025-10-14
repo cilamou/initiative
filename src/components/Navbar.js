@@ -37,7 +37,7 @@ function Navbar() {
                         width={60}
                         height={50}
                     />
-                    <span className="logo-text">initiative</span>
+                    <span className="logo-text">rccf</span>
                 </Link>
 
                 {/* burger menu */}
@@ -59,22 +59,22 @@ function Navbar() {
                     )}
                 </div>
                 <ul className={click ? 'nav-menu active' : 'nav-menu'}>
-                    <li className='nav-item'>
+                    <li className='nave-item'>
                         <Link to='/' className='nav-links' onClick={closeMobileMenu}>
                             Home
                         </Link>
                     </li>
-                    <li className='nav-item'>
+                    <li className='nave-item'>
                         <Link to='/take-action' className='nav-links' onClick={closeMobileMenu}>
                             Take Action
                         </Link>
                     </li>
-                    <li className='nav-item'>
+                    <li className='nave-item'>
                         <Link to='/discussions' className='nav-links' onClick={closeMobileMenu}>
                             Discussions
                         </Link>
                     </li>
-                    <li className='nav-item'>
+                    <li className='nave-item'>
                         <Link to='/events' className='nav-links' onClick={closeMobileMenu}>
                             Events
                         </Link>
