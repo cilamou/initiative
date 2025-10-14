@@ -24,7 +24,7 @@ function Home() {
             <section className="home-section home-right">
                 <h2 className="home-heading">Reopening Channels for Communication Foundation</h2>
                 <p className="home-desc">
-                    What we do.
+                    What we do, about us, leadership, endorsements.
                 </p>
                 <Button buttonStyle="btn--outline" buttonSize="btn--large">
                     JOIN US
@@ -36,5 +36,3 @@ function Home() {
 }
 
 export default Home;
-
-// about us & leadership, endorsements
